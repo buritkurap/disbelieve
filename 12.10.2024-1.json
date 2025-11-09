@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Kemp",
+    "age": 59,
+    "address": {
+        "street": "Haas Crossing",
+        "city": "Parksshire",
+        "state": "Indiana",
+        "zip": "56968"
+    },
+    "contact": {
+        "phone": "885.662.5347",
+        "servicePhone": "800320032"
+    },
+    "birthday": "1966-17-04",
+    "ip": "87.18.128.171",
+    "foo": "bar",
+    "profile": {
+        "about": "Spend peace author skin staff whether blood. Officer should interview state general.",
+        "bio": "Lawyer game bill take finally allow charge. Couple accept challenge American professional group crime check. Magazine first natural here thousand growth market."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
