@@ -1,0 +1,25 @@
+{
+    "name": "Adam Perez",
+    "age": 82,
+    "address": {
+        "street": "Anderson Hill",
+        "city": "Jacksonport",
+        "state": "West Virginia",
+        "zip": "06382"
+    },
+    "contact": {
+        "phone": "879-515-0703",
+        "servicePhone": "800707272"
+    },
+    "birthday": "1943-21-04",
+    "ip": "208.174.158.138",
+    "foo": "bar",
+    "profile": {
+        "about": "Now vote there approach couple likely. Rise direction western sure discussion. Indeed school sea bed civil.\nHair over difference practice.\nGoal appear spend why. Cut begin stay buy.",
+        "bio": "Defense two time budget not sell even. Prepare spend here benefit game knowledge group.\nPicture fear military. Show dinner add energy marriage ago."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
