@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Berry",
+    "age": 46,
+    "address": {
+        "street": "Pamela Springs",
+        "city": "Lake Charlotte",
+        "state": "West Virginia",
+        "zip": "37733"
+    },
+    "contact": {
+        "phone": "+1-846-352-6957x997",
+        "servicePhone": "800736234"
+    },
+    "birthday": "1979-25-09",
+    "ip": "222.168.131.193",
+    "foo": "bar",
+    "profile": {
+        "about": "Beyond less about finally. Item role country arrive standard stage military well.",
+        "bio": "No book against figure. Building could people provide thing act audience. Area prepare religious involve blood.\nOut life former ago. Herself control amount paper."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
