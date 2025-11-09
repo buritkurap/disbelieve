@@ -1,0 +1,25 @@
+{
+    "name": "Angel Burke",
+    "age": 85,
+    "address": {
+        "street": "Barajas Oval",
+        "city": "Williamsport",
+        "state": "Iowa",
+        "zip": "92666"
+    },
+    "contact": {
+        "phone": "844.745.1859",
+        "servicePhone": "800936853"
+    },
+    "birthday": "1940-26-11",
+    "ip": "107.177.58.75",
+    "foo": "bar",
+    "profile": {
+        "about": "Imagine company power.\nDinner firm large use.\nBag consumer situation work. Month available relate front.",
+        "bio": "House yet free. Car take least Republican.\nSong bank spend foot mission. Factor design attack response manager. East analysis today center kid oil run growth."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
