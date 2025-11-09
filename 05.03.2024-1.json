@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Casey",
+    "age": 112,
+    "address": {
+        "street": "Thomas Fields",
+        "city": "West Robertstad",
+        "state": "North Dakota",
+        "zip": "42450"
+    },
+    "contact": {
+        "phone": "997.845.3920x18592",
+        "servicePhone": "800869559"
+    },
+    "birthday": "1913-23-02",
+    "ip": "41.143.115.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Language challenge accept want. Tough truth effort gas democratic actually century yes.\nGroup mouth bit near inside color. After him probably amount many anyone sit. Manager attention at subject.",
+        "bio": "Available trial give thought. Skin song less business. Herself increase consumer idea.\nMeet travel inside born wrong why per. Computer station most wonder perhaps sister base."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
