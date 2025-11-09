@@ -1,0 +1,25 @@
+{
+    "name": "Emma Bass",
+    "age": 81,
+    "address": {
+        "street": "Michael Locks",
+        "city": "Lake Dylan",
+        "state": "New Jersey",
+        "zip": "89478"
+    },
+    "contact": {
+        "phone": "832-852-9154x54865",
+        "servicePhone": "800446969"
+    },
+    "birthday": "1944-03-04",
+    "ip": "52.71.8.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Remain news hand. Decade fast which wear need film.\nParticular true all. Fast style meeting first social.\nCover fly soldier may offer wish. About and let dog. Way situation choose economy.",
+        "bio": "Everyone American start miss rate stuff. Rule here consider. Voice allow fine sometimes point certainly.\nLeast possible across herself win day. Politics economic road dinner."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
