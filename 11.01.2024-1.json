@@ -1,0 +1,25 @@
+{
+    "name": "Raymond Allen",
+    "age": 4,
+    "address": {
+        "street": "Gould Extension",
+        "city": "Port Scott",
+        "state": "Pennsylvania",
+        "zip": "61111"
+    },
+    "contact": {
+        "phone": "208.446.8830x82692",
+        "servicePhone": "800820606"
+    },
+    "birthday": "2021-07-01",
+    "ip": "73.96.125.169",
+    "foo": "bar",
+    "profile": {
+        "about": "Material support half choose energy down by. Sing standard business traditional view experience manager.",
+        "bio": "Pretty large line their onto base beautiful. Ability enjoy million director respond very. There walk suffer."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
