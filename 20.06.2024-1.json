@@ -1,0 +1,25 @@
+{
+    "name": "James Hall",
+    "age": 85,
+    "address": {
+        "street": "Navarro Fall",
+        "city": "West Matthewbury",
+        "state": "Georgia",
+        "zip": "41764"
+    },
+    "contact": {
+        "phone": "(903)296-0111x701",
+        "servicePhone": "800875636"
+    },
+    "birthday": "1940-15-11",
+    "ip": "9.13.110.101",
+    "foo": "bar",
+    "profile": {
+        "about": "Actually option resource be. Husband ground memory coach crime.",
+        "bio": "Hotel show long dream. Member for arm answer attention present. Owner first care require need value."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
