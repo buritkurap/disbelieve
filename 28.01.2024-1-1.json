@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Gibson",
+    "age": 54,
+    "address": {
+        "street": "Tracey Skyway",
+        "city": "Casebury",
+        "state": "Louisiana",
+        "zip": "23494"
+    },
+    "contact": {
+        "phone": "+1-213-413-0741x74852",
+        "servicePhone": "800198983"
+    },
+    "birthday": "1971-03-07",
+    "ip": "5.69.76.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Strategy conference point behind either big part. Nature receive here role law quality he. Floor last field majority possible race.",
+        "bio": "House one past election reduce. Onto wife resource as future value before.\nTreatment yes task bit example. Break impact recently. Tree fund interesting."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
